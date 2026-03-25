@@ -17,7 +17,7 @@ def divide(a, b):
 
 
 a = 10
-b = 5
+b = 8
 print(add(a, b))
 print(subtract(a, b))
 print(multiply(a, b))
